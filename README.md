@@ -9,6 +9,7 @@ I'm Andreas ([@AndreasJohann](https://github.com/AndreasJohann)), and I started 
 - **HTML** — page structure and semantic elements
 - **CSS** — styling, selectors, layout fundamentals and an interactive CSS workspace
 - **JavaScript** — syntax, programming logic and practical examples
+- **DOM & Browser** — select and manipulate HTML elements, inspect the DOM tree, work with browser collections, and try isolated interactive previews
 - **Terminal** — command-line navigation and file operations
 - **Git & GitHub** — version control, collaboration and deployment
 
